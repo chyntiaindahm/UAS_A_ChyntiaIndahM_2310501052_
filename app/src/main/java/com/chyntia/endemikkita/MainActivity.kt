@@ -86,7 +86,7 @@ class MainActivity : AppCompatActivity() {
 
                 override fun onItemSelected(
                     parent: AdapterView<*>?,
-                    view: android.view.View?,
+                    view: View?,
                     position: Int,
                     id: Long
                 ) {

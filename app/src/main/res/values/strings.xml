@@ -1,3 +1,6 @@
 <resources>
     <string name="app_name">EndemikKita</string>
+    <string name="asal_format">Asal : %1$s</string>
+    <string name="hapus_favorit_confirm">Apakah Anda yakin ingin menghapus \"%1$s\" dari favorit?</string>
+    <string name="hapus_favorit_success">%1$s dihapus dari favorit</string>
 </resources>
