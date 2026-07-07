@@ -46,13 +46,15 @@ Data pada aplikasi diperoleh melalui API:
 
 <img src="ss_img/splash_activity.png" width="300">
 
+---
 
 ## 🏠 Halaman Utama
 
 Menampilkan daftar flora dan fauna endemik Indonesia dalam bentuk card.
 
-<img src="ss_img/home_activity.png" width="300">
+<img src="ss_img/main_activity.png" width="300">
 
+---
 
 ## 🌿 Halaman Detail
 
@@ -60,6 +62,7 @@ Menampilkan informasi lengkap mengenai spesies yang dipilih.
 
 <img src="ss_img/detail_activity.png" width="300">
 
+---
 
 ## ❤️ Halaman Favorit
 
@@ -67,6 +70,7 @@ Menampilkan daftar spesies yang telah disimpan pengguna.
 
 <img src="ss_img/favorite_activity.png" width="300">
 
+---
 
 ## 👤 Halaman Profil
 
